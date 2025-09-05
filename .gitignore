@@ -1,0 +1,16 @@
+﻿# Build output
+/target/
+
+# IDEs
+/.idea/
+/*.iml
+.vscode/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Secrets (do NOT commit)
+src/main/resources/db/*.json
+*.keystore
+*.jks
